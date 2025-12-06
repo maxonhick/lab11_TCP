@@ -1,0 +1,123 @@
+﻿2025-12-06_14:29:49.704 [INFO    ]   Laboratory work №11: TCP Client
+2025-12-06_14:29:49.708 [INFO    ] Connetion to server 127.0.0.1:8888
+2025-12-06_14:29:49.712 [INFO    ] Trying connect to server...
+2025-12-06_14:29:49.716 [INFO    ] Succesfully connected to srver
+2025-12-06_14:29:55.665 [INFO    ] Sended: HELP
+2025-12-06_14:29:55.670 [INFO    ] Recived: Available commands:
+HELP - Show this help
+LIST - List all available tickers
+EXIT - Disconnect from server
+<TICKER> - Get latest price for specified ticker
+2025-12-06_14:30:00.298 [INFO    ] Sended: LIST
+2025-12-06_14:30:00.566 [INFO    ] Recived: Available tickers (99):
+AACG
+AACI
+AACIW
+AADI
+AAL
+AAME
+AAOI
+AAON
+AAPL
+AATC
+AAWW
+ABCB
+ABCL
+ABCM
+ABEO
+ABGI
+ABIO
+ABMD
+ABNB
+ABOS
+ABSI
+ABST
+ABTX
+ABUS
+ABVC
+ACABU
+ACAD
+ACAH
+ACAXU
+ACB
+ACBA
+ACBAU
+ACBAW
+ACBI
+ACCD
+ACER
+ACET
+ACEV
+ACEVU
+ACEVW
+ACGL
+ACGLN
+ACGLO
+ACHC
+ACHL
+ACHV
+ACIU
+ACIW
+ACKIT
+ACKIU
+ACKIW
+ACLS
+ACMR
+ACNB
+ACOR
+ACQR
+ACQRU
+ACQRW
+ACRS
+ACRX
+ACST
+ACT
+ACTD
+ACTDU
+ACTDW
+ACTG
+ACVA
+ACXP
+ADAG
+ADAL
+ADALU
+ADAP
+ADBE
+ADER
+ADERU
+ADERW
+ADES
+ADGI
+ADI
+ADIL
+ADMA
+ADMP
+ADN
+ADNWW
+ADOC
+ADOCR
+ADOCW
+ADP
+ADPT
+ADSE
+ADSEW
+ADSK
+ADTH
+ADTHW
+ADTN
+ADTX
+ADUS
+ADV
+ADVM
+2025-12-06_14:30:08.962 [INFO    ] Sended: HELP
+2025-12-06_14:30:08.963 [INFO    ] Recived: Available commands:
+HELP - Show this help
+LIST - List all available tickers
+EXIT - Disconnect from server
+<TICKER> - Get latest price for specified ticker
+2025-12-06_14:30:17.765 [INFO    ] Sended: AAPL
+2025-12-06_14:30:17.853 [INFO    ] Recived: AAPL: 278,78
+2025-12-06_14:30:21.851 [INFO    ] Sended: EXIT
+2025-12-06_14:30:21.852 [INFO    ] Recived: GOODBYE
+2025-12-06_14:30:21.856 [INFO    ] Connection is finished
+2025-12-06_14:30:21.856 [INFO    ] Client finished

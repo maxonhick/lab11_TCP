@@ -1,0 +1,125 @@
+﻿2025-12-06_15:24:21.498 [INFO    ]    Laboratory work №11: TCP Server ===
+2025-12-06_15:24:21.501 [INFO    ] Starting TCP server on 127.0.0.1:8888
+2025-12-06_15:24:21.535 [INFO    ] Server is starting and waiting connection on port 8888
+2025-12-06_15:24:47.392 [INFO    ] Client is connected: 127.0.0.1
+2025-12-06_15:24:47.393 [INFO    ] Start working with client 127.0.0.1
+2025-12-06_15:24:53.392 [INFO    ] Recive from 127.0.0.1: HELP
+2025-12-06_15:24:53.395 [INFO    ] Sended 127.0.0.1: Available commands:
+HELP - Show this help
+LIST - List all available tickers
+EXIT - Disconnect from server
+<TICKER> - Get latest price for specified ticker
+2025-12-06_15:24:56.852 [INFO    ] Recive from 127.0.0.1: AAPL
+2025-12-06_15:24:57.154 [INFO    ] Found latest price for AAPL: 278,78
+2025-12-06_15:24:57.154 [INFO    ] Sended 127.0.0.1: AAPL: 278,78
+2025-12-06_15:25:01.765 [INFO    ] Recive from 127.0.0.1: LIST
+2025-12-06_15:25:01.776 [INFO    ] Found 99 tickers in database
+2025-12-06_15:25:01.776 [INFO    ] Sended 127.0.0.1: Available tickers (99):
+AACG
+AACI
+AACIW
+AADI
+AAL
+AAME
+AAOI
+AAON
+AAPL
+AATC
+AAWW
+ABCB
+ABCL
+ABCM
+ABEO
+ABGI
+ABIO
+ABMD
+ABNB
+ABOS
+ABSI
+ABST
+ABTX
+ABUS
+ABVC
+ACABU
+ACAD
+ACAH
+ACAXU
+ACB
+ACBA
+ACBAU
+ACBAW
+ACBI
+ACCD
+ACER
+ACET
+ACEV
+ACEVU
+ACEVW
+ACGL
+ACGLN
+ACGLO
+ACHC
+ACHL
+ACHV
+ACIU
+ACIW
+ACKIT
+ACKIU
+ACKIW
+ACLS
+ACMR
+ACNB
+ACOR
+ACQR
+ACQRU
+ACQRW
+ACRS
+ACRX
+ACST
+ACT
+ACTD
+ACTDU
+ACTDW
+ACTG
+ACVA
+ACXP
+ADAG
+ADAL
+ADALU
+ADAP
+ADBE
+ADER
+ADERU
+ADERW
+ADES
+ADGI
+ADI
+ADIL
+ADMA
+ADMP
+ADN
+ADNWW
+ADOC
+ADOCR
+ADOCW
+ADP
+ADPT
+ADSE
+ADSEW
+ADSK
+ADTH
+ADTHW
+ADTN
+ADTX
+ADUS
+ADV
+ADVM
+2025-12-06_15:25:10.811 [INFO    ] Recive from 127.0.0.1: ADVM
+2025-12-06_15:25:10.818 [INFO    ] Found latest price for ADVM: 4,26
+2025-12-06_15:25:10.819 [INFO    ] Sended 127.0.0.1: ADVM: 4,26
+2025-12-06_15:25:15.618 [INFO    ] Recive from 127.0.0.1: EXIT
+2025-12-06_15:25:15.618 [INFO    ] Sended 127.0.0.1: GOODBYE
+2025-12-06_15:25:15.619 [INFO    ] Client 127.0.0.1 disconected
+2025-12-06_15:25:15.622 [INFO    ] Connection with client 127.0.0.1 closed
+2025-12-06_15:25:26.164 [INFO    ] Recive command to stop server
+2025-12-06_15:25:26.166 [INFO    ] Server is stoped

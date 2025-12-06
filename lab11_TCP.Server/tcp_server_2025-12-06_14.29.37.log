@@ -1,0 +1,128 @@
+﻿2025-12-06_14:29:37.220 [INFO    ]    Laboratory work №11: TCP Server ===
+2025-12-06_14:29:37.224 [INFO    ] Starting TCP server on 127.0.0.1:8888
+2025-12-06_14:29:37.263 [INFO    ] Server is starting and waiting connection on port 8888
+2025-12-06_14:29:37.265 [INFO    ] Waiting client connection...
+2025-12-06_14:29:49.718 [INFO    ] Client is connected: 127.0.0.1
+2025-12-06_14:29:49.719 [INFO    ] Waiting client connection...
+2025-12-06_14:29:49.719 [INFO    ] Start working with client 127.0.0.1
+2025-12-06_14:29:55.666 [INFO    ] Получено от 127.0.0.1: HELP
+2025-12-06_14:29:55.670 [INFO    ] Отправлено 127.0.0.1: Available commands:
+HELP - Show this help
+LIST - List all available tickers
+EXIT - Disconnect from server
+<TICKER> - Get latest price for specified ticker
+2025-12-06_14:30:00.299 [INFO    ] Получено от 127.0.0.1: LIST
+2025-12-06_14:30:00.566 [INFO    ] Found 99 tickers in database
+2025-12-06_14:30:00.566 [INFO    ] Отправлено 127.0.0.1: Available tickers (99):
+AACG
+AACI
+AACIW
+AADI
+AAL
+AAME
+AAOI
+AAON
+AAPL
+AATC
+AAWW
+ABCB
+ABCL
+ABCM
+ABEO
+ABGI
+ABIO
+ABMD
+ABNB
+ABOS
+ABSI
+ABST
+ABTX
+ABUS
+ABVC
+ACABU
+ACAD
+ACAH
+ACAXU
+ACB
+ACBA
+ACBAU
+ACBAW
+ACBI
+ACCD
+ACER
+ACET
+ACEV
+ACEVU
+ACEVW
+ACGL
+ACGLN
+ACGLO
+ACHC
+ACHL
+ACHV
+ACIU
+ACIW
+ACKIT
+ACKIU
+ACKIW
+ACLS
+ACMR
+ACNB
+ACOR
+ACQR
+ACQRU
+ACQRW
+ACRS
+ACRX
+ACST
+ACT
+ACTD
+ACTDU
+ACTDW
+ACTG
+ACVA
+ACXP
+ADAG
+ADAL
+ADALU
+ADAP
+ADBE
+ADER
+ADERU
+ADERW
+ADES
+ADGI
+ADI
+ADIL
+ADMA
+ADMP
+ADN
+ADNWW
+ADOC
+ADOCR
+ADOCW
+ADP
+ADPT
+ADSE
+ADSEW
+ADSK
+ADTH
+ADTHW
+ADTN
+ADTX
+ADUS
+ADV
+ADVM
+2025-12-06_14:30:08.963 [INFO    ] Получено от 127.0.0.1: HELP
+2025-12-06_14:30:08.963 [INFO    ] Отправлено 127.0.0.1: Available commands:
+HELP - Show this help
+LIST - List all available tickers
+EXIT - Disconnect from server
+<TICKER> - Get latest price for specified ticker
+2025-12-06_14:30:17.765 [INFO    ] Получено от 127.0.0.1: AAPL
+2025-12-06_14:30:17.852 [INFO    ] Found latest price for AAPL: 278,78
+2025-12-06_14:30:17.853 [INFO    ] Отправлено 127.0.0.1: AAPL: 278,78
+2025-12-06_14:30:21.851 [INFO    ] Получено от 127.0.0.1: EXIT
+2025-12-06_14:30:21.852 [INFO    ] Отправлено 127.0.0.1: GOODBYE
+2025-12-06_14:30:21.852 [INFO    ] Клиент 127.0.0.1 запросил отключение
+2025-12-06_14:30:21.856 [INFO    ] Соединение с клиентом 127.0.0.1 закрыто

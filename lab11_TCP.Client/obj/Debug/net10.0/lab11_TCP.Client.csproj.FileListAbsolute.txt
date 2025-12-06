@@ -1,0 +1,14 @@
+/Users/maxon412/Applications/projects/lab11_TCP/lab11_TCP.Client/bin/Debug/net10.0/lab11_TCP.Client
+/Users/maxon412/Applications/projects/lab11_TCP/lab11_TCP.Client/bin/Debug/net10.0/lab11_TCP.Client.deps.json
+/Users/maxon412/Applications/projects/lab11_TCP/lab11_TCP.Client/bin/Debug/net10.0/lab11_TCP.Client.runtimeconfig.json
+/Users/maxon412/Applications/projects/lab11_TCP/lab11_TCP.Client/bin/Debug/net10.0/lab11_TCP.Client.dll
+/Users/maxon412/Applications/projects/lab11_TCP/lab11_TCP.Client/bin/Debug/net10.0/lab11_TCP.Client.pdb
+/Users/maxon412/Applications/projects/lab11_TCP/lab11_TCP.Client/obj/Debug/net10.0/lab11_TCP.Client.GeneratedMSBuildEditorConfig.editorconfig
+/Users/maxon412/Applications/projects/lab11_TCP/lab11_TCP.Client/obj/Debug/net10.0/lab11_TCP.Client.AssemblyInfoInputs.cache
+/Users/maxon412/Applications/projects/lab11_TCP/lab11_TCP.Client/obj/Debug/net10.0/lab11_TCP.Client.AssemblyInfo.cs
+/Users/maxon412/Applications/projects/lab11_TCP/lab11_TCP.Client/obj/Debug/net10.0/lab11_TCP.Client.csproj.CoreCompileInputs.cache
+/Users/maxon412/Applications/projects/lab11_TCP/lab11_TCP.Client/obj/Debug/net10.0/lab11_TCP.Client.dll
+/Users/maxon412/Applications/projects/lab11_TCP/lab11_TCP.Client/obj/Debug/net10.0/refint/lab11_TCP.Client.dll
+/Users/maxon412/Applications/projects/lab11_TCP/lab11_TCP.Client/obj/Debug/net10.0/lab11_TCP.Client.pdb
+/Users/maxon412/Applications/projects/lab11_TCP/lab11_TCP.Client/obj/Debug/net10.0/lab11_TCP.Client.genruntimeconfig.cache
+/Users/maxon412/Applications/projects/lab11_TCP/lab11_TCP.Client/obj/Debug/net10.0/ref/lab11_TCP.Client.dll
